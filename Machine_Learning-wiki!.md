@@ -1,3 +1,4 @@
 Welcome to the Machine_Learning wiki!
 
-ML Model Categories
+ML model categories
+
